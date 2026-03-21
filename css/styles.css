@@ -145,13 +145,9 @@ ul {
     color: #2e2f42;
 }
 .text-ul {
-    font-weight: 400;
-    font-size: 16px;
-    letter-spacing: 0.02em;
     color: #434455;
     list-style-type: none;
     text-decoration: none;
-    line-height: 1.5;
 }
 .t-ul-1 {
     font-weight: 500;
@@ -160,12 +156,26 @@ ul {
     color: #2e2f42;
     line-height: 1.2;
 }
+.t-p-1 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
 .t-ul-2 {
     font-weight: 500;
     font-size: 20px;
     letter-spacing: 0.02em;
     color: #2e2f42;
     line-height: 1.2;
+}
+.t-p-2 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
 }
 .t-ul-3 {
     font-weight: 500;
@@ -174,12 +184,26 @@ ul {
     color: #2e2f42;
     line-height: 1.2;
 }
+.t-p-3 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
 .t-ul-4 {
     font-weight: 500;
     font-size: 20px;
     letter-spacing: 0.02em;
     color: #2e2f42;
     line-height: 1.2;
+}
+.t-p-4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
 }
 .h2-ot {
     font-weight: 700;
@@ -192,7 +216,7 @@ ul {
 .img {
     list-style-type: none;
     text-decoration: none;
-    color: #f4f4fd;
+    color: white;
     background-color: #f4f4fd;
 }
 .img-1 {
