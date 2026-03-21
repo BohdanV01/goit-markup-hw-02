@@ -38,8 +38,14 @@ ul {
     line-height: 1.5;
 }
 .li-s:hover {
-    background-color: blue;
-    color: #000;
+    background-color: #404bbf;
+    color: white;
+}
+
+.li-s:focus {
+    background-color: #404bbf;
+    color: white;
+    cursor: pointer;
 }
 .li-p {
     text-decoration: none;
@@ -51,8 +57,14 @@ ul {
     line-height: 1.5;
 }
 .li-p:hover {
-    background-color: blue;
-    color: #000;
+    background-color: #404bbf;
+    color: white;
+}
+
+.li-p:focus {
+    background-color: #404bbf;
+    color: white;
+    cursor: pointer;
 }
 .li-c {
     text-decoration: none;
@@ -64,36 +76,52 @@ ul {
     line-height: 1.5;
 }
 .li-c:hover {
-    background-color: blue;
-    color: #000;
+    background-color: #404bbf;
+    color: white;
+}
+
+.li-c:focus {
+    background-color: #404bbf;
+    color: white;
+    cursor: pointer;
 }
 .mail {
+    font-style: normal
     text-decoration: none;
     font-family: "Roboto", sans-serif;
     list-style-type: none;
     font-weight: 400;
     font-size: 16px;
     letter-spacing: 0.02em;
-    color: #434455;
+    color: #2e2f42;
     line-height: 1.5;
 }
 .mail:hover {
-    background-color: blue;
-    color: #000;
+    background-color: #404bbf ;
+    color: white;
+}
+.mail:focus {
+    background-color: #404bbf;
+    color: white;
+    cursor: pointer;
 }
 .tel {
-    text-decoration: none;
+    font-style: normal
     font-family: "Roboto", sans-serif;
-    list-style-type: none;
     font-weight: 400;
     font-size: 16px;
     letter-spacing: 0.02em;
-    color: #434455;
+    color: #2e2f42;
     line-height: 1.5;
 }
 .tel:hover {
-    background-color: blue;
-    color: #000;
+    background-color: #404bbf;
+    color: white;
+}
+.tel:focus {
+    background-color: #404bbf;
+    color: white;
+    cursor: pointer;
 }
 .main-s {
     background: #2e2f42;
@@ -167,6 +195,7 @@ ul {
     list-style-type: none;
     text-decoration: none;
     color: #f4f4fd;
+    background-color: #ffffff;
 }
 .h3-mg-1{
     text-align: center;
@@ -174,7 +203,8 @@ ul {
     font-size: 20px;
     letter-spacing: 0.02em;
     color: #2e2f42;
-    line-height: 1.5;
+    line-height: 1.2;
+    background-color: #f4f4fd;
 }
 .p-1 {
     font-weight: 400;
@@ -182,7 +212,8 @@ ul {
     letter-spacing: 0.02em;
     text-align: center;
     color: #434455;
-    line-height: 1.2;
+    line-height: 1.5;
+    background-color: #f4f4fd;
 }
 .h3-mg-2 {
     text-align: center;
@@ -190,7 +221,8 @@ ul {
     font-size: 20px;
     letter-spacing: 0.02em;
     color: #2e2f42;
-    line-height: 1.5;
+    line-height: 1.2;
+    background-color: #f4f4fd;
 }
 .p-2 {
     font-weight: 400;
@@ -198,7 +230,8 @@ ul {
     letter-spacing: 0.02em;
     text-align: center;
     color: #434455;
-    line-height: 1.2;
+    line-height: 1.5;
+    background-color: #f4f4fd;
 }
 .h3-mg-3 {
     text-align: center;
@@ -206,7 +239,8 @@ ul {
     font-size: 20px;
     letter-spacing: 0.02em;
     color: #2e2f42;
-    line-height: 1.5;
+    line-height: 1.2;
+    background-color: #f4f4fd;
 }
 .p-3 {
     font-weight: 400;
@@ -214,7 +248,8 @@ ul {
     letter-spacing: 0.02em;
     text-align: center;
     color: #434455;
-    line-height: 1.2;
+    line-height: 1.5;
+    background-color: #f4f4fd;
 }
 .h3-mg-4 {
     text-align: center;
@@ -222,7 +257,8 @@ ul {
     font-size: 20px;
     letter-spacing: 0.02em;
     color: #2e2f42;
-    line-height: 1.5;
+    line-height: 1.2;
+    background-color: #f4f4fd;
 }
 .p-4 {
     font-weight: 400;
@@ -230,7 +266,8 @@ ul {
     letter-spacing: 0.02em;
     text-align: center;
     color: #434455;
-    line-height: 1.2;
+    line-height: 1.5;
+    background-color: #f4f4fd;
 }
 .h2-op {
     font-weight: 700;
@@ -356,4 +393,5 @@ ul {
     font-size: 16px;
     letter-spacing: 0.02em;
     color: #f4f4fd;
+    line-height: 1.5;
 }
