@@ -123,9 +123,10 @@ ul {
     background: #4d5ae5;
     color: #ffffff;
     cursor: pointer;
-    border-radius: 4px;
-    width: 169px;
-    height: 56px;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
 }
 .main-button:hover {
     background: #404bbf;
@@ -187,13 +188,24 @@ ul {
     text-align: center;
     color: #2e2f42;
     line-height: 1.11;
-    background-color: #f4f4fd;
 }
 .img {
     list-style-type: none;
     text-decoration: none;
     color: #f4f4fd;
     background-color: #f4f4fd;
+}
+.img-1 {
+    background-color: white;
+}
+.img-2 {
+    background-color: white;
+}
+.img-3 {
+    background-color: white;
+}
+.img-4 {
+    background-color: white;
 }
 .h3-mg-1{
     text-align: center;
@@ -270,6 +282,7 @@ ul {
 .ul-li-mg {
     list-style-type: none;
     text-decoration: none;
+    background-color: white;
 }
 .op-h3-1 {
     font-weight: 500;
@@ -367,6 +380,7 @@ ul {
     color: #f4f4fd;
     list-style-type: none;
     text-decoration: none;
+    line-height: 1.17;
     }
 .footer-logo-in {
     font-family: "Raleway", sans-serif;
@@ -377,6 +391,7 @@ ul {
     color: #4d5ae5;
     list-style-type: none;
     text-decoration: none;
+    line-height: 1.17;
 }
 .footer-p {
     font-weight: 400;
