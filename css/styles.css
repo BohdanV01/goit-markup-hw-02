@@ -122,6 +122,19 @@ ul {
 .main-button {
     background: #4d5ae5;
     color: #ffffff;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 169px;
+    height: 56px;
+}
+.main-button:hover {
+    background: #404bbf;
+    color: #ffffff;
+}
+
+.main-button:focus {
+    background: #404bbf;
+    color: #ffffff;
 }
 .h2-of {
     font-weight: 700;
