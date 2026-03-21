@@ -216,18 +216,12 @@ ul {
 .img {
     list-style-type: none;
     text-decoration: none;
-    color: white;
+    color: #434455;
     background-color: #f4f4fd;
 }
-.img-1 {
-    background-color: white;
-}
-.img-2 {
-    background-color: white;
-}
-.img-3 {
-    background-color: white;
-}
+.img-1,
+.img-2,
+.img-3,
 .img-4 {
     background-color: white;
 }
